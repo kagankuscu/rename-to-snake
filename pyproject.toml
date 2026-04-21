@@ -1,0 +1,17 @@
+[project]
+name = "rename-to-snake"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "rich>=14.3.3",
+    "typer>=0.24.1",
+]
+
+[project.scripts]
+rename-to-snake = "rename_to_snake:app"
+
+[build-system]
+requires = ["flit-core>=3.2"]
+build-backend = "flit_core.buildapi"
